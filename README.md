@@ -46,4 +46,6 @@ APK 尚未发布。发布后可在 [GitHub Releases](https://github.com/fbinba39
 
 ## 问题反馈
 
+欢迎加入 QQ 群 **442125481** 交流使用体验和反馈问题。
+
 请在 [GitHub Issues](https://github.com/fbinba3955/flymby-android-tv/issues) 附上电视或盒子的型号、系统版本、Flymby 版本和复现步骤。提交截图或日志前，请遮盖服务器地址、账号和访问令牌。
