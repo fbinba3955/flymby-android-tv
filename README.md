@@ -4,7 +4,7 @@ Flymby 是一款面向 Android TV 和 Google TV 的媒体客户端。用电视�
 
 ## 下载
 
-APK 尚未发布。发布后可在 [GitHub Releases](https://github.com/fbinba3955/flymby-android-tv/releases) 下载。
+可在 [GitHub Releases](https://github.com/fbinba3955/flymby-android-tv/releases/latest) 下载最新正式版安装包（当前版本 `v0.6.10`）。
 
 电视或电视盒子需运行 Android 8.0 或更高版本，并使用 ARM 系统。按设备系统支持的架构选择安装包：
 
